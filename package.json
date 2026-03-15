@@ -1,0 +1,46 @@
+{
+  "name": "sounpad",
+  "version": "1.0.0",
+  "description": "Masaüstü Soundpad uygulaması - ses klipleri ve global hotkey desteği",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "prepare:vbcable": "node scripts/download-vbcable.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "electron .",
+    "electron:build": "npm run prepare:vbcable && npm run build && electron-builder",
+    "dev:vite": "vite"
+  },
+  "keywords": ["soundpad", "electron", "react", "audio"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "vite": "^5.0.8",
+    "wait-on": "^7.2.0"
+  },
+  "build": {
+    "appId": "com.sounpad.app",
+    "productName": "Sounpad",
+    "directories": {
+      "output": "dist"
+    },
+    "extraResources": [
+      {
+        "from": "resources/vbcable/",
+        "to": "vbcable"
+      }
+    ]
+  }
+}
