@@ -102,7 +102,3 @@ Steam/paket dağıtımında VB-Cable zip pakete dahil edilir; kullanıcı ek kur
 - Örnek: `Ctrl+Shift+A`, `Alt+1`
 - Kısayol atamak için kart üzerindeki "Kısayol ata" alanına tıklayıp tuşlara basın.
 - Global hotkey uygulama minimize olsa bile çalışır.
-
-## Lisans
-
-MIT
